@@ -1,6 +1,6 @@
 # Vexa
 
-A warm, frosted-glass music player. Streams your YouTube Music library, plays files on your device, backs itself up to your Drive.
+A warm, frosted-glass music player. Streams your YouTube Music library, plays files on your device.
 
 **Android** and **Windows** — get the latest builds from [Releases](../../releases).
 
@@ -15,4 +15,8 @@ Installs alongside any other music app; nothing else on your phone is touched. A
 
 ## Windows
 
-The same library and player on the desktop, in the Vexa palette.
+The same library and player on the desktop, in the Vexa palette. Crossfade, Auto Mix (beat-aligned), skip silence, equalizer, sleep timer, playback speed, shuffle and repeat. Dark and light themes (follows Windows, with a manual switch).
+
+On first sign-in it downloads a Chromium package (about 140 MB). Android-only features (downloads, Listen Together, Drive backup) are not in the Windows app.
+
+Vexa is a modified version of [BitChord](https://github.com/kushagrasinghx/BitChord), licensed under GPLv3.
